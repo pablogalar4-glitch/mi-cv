@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi CV — Pablo Galar</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <main class="cv">
+    <button type="button" class="btn-pdf" onclick="window.print()">
+      Descargar en PDF
+    </button>
+
+    <header class="cv-header">
+      <img
+        class="cv-photo"
+        src="img/bill.jpg"
+        alt="Foto de perfil"
+        width="140"
+        height="140"
+      >
+      <div class="cv-intro">
+        <h1>Pablo Galar</h1>
+        <p class="cv-role">Estudiante de Ingeniería Informática · UPNA</p>
+        <p class="cv-bio">
+          Breve descripción personal: mejorar el mundo usando la tecnología,
+          la tecnología que más me gusta es la de la naturaleza.
+        </p>
+        <a class="btn-contact" href="mailto:galar.180501@e.unavarra.es">
+          Contáctame
+        </a>
+      </div>
+    </header>
+
+    <section class="cv-section">
+      <h2>Formación</h2>
+      <ul>
+        <li>
+          <strong>Grado en Ingeniería Informática</strong> Universidad Pública
+          de Navarra (UPNA)
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Habilidades</h2>
+      <ul>
+        <li>HTML y CSS</li>
+        <li>Git (control de versiones)</li>
+        <li>Python, C y Java</li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Idiomas</h2>
+      <ul>
+        <li><strong>Español:</strong> Nativo</li>
+        <li><strong>Inglés:</strong> Nivel B2</li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Proyectos</h2>
+      <ul>
+        <li>
+          <strong>UPNA Direct:</strong> Sistema de cálculo y comparación de pólizas de seguros en Python.
+        </li>
+        <li>
+          <strong>Conversor de Temperaturas:</strong> Módulo Python documentado automáticamente con Sphinx.
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Hobbies</h2>
+      <button
+        type="button"
+        class="btn-contact"
+        onclick="document.getElementById('visor-hobby').style.display='flex'"
+      >
+        Interesante
+      </button>
+
+      <div
+        id="visor-hobby"
+        onclick="this.style.display='none'"
+        style="display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.9); justify-content: center; align-items: center; z-index: 9999; cursor: pointer;"
+      >
+        <img
+          src="img/hobby.jpg"
+          alt="Hobby a pantalla completa"
+          style="max-width: 95vw; max-height: 95vh; border-radius: 8px; box-shadow: 0 0 25px rgba(0,0,0,0.8);"
+        >
+        <span style="position: fixed; top: 20px; right: 30px; color: #fff; font-size: 2rem; font-weight: bold;">
+          &times;
+        </span>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Presentación en vídeo</h2>
+      <a
+        class="btn-contact"
+        href="https://www.youtube.com/watch?v=dhsy6epaJGs"
+        target="_blank"
+      >
+        Ver vídeo en YouTube
+      </a>
+    </section>
+  </main>
+</body>
+</html>
